@@ -19,10 +19,22 @@
 </head>
 <body id="top" class="nips-body">
   <main class="nips">
+    <div class="nips-hero">
+    <header class="nips-head">
+      <div class="nips-logos">
+        <img class="nips-logo--mpi" src="/assets/nips/logo-mpi-cbs.svg" alt="Max Planck Institute for Human Cognitive and Brain Sciences" width="1600" height="300">
+        <img class="nips-logo--scads" src="/assets/nips/logo-scads-ai.png" alt="ScaDS.AI Dresden Leipzig" width="1609" height="644">
+      </div>
+      <p class="nips-event">NeurIPS 2026</p>
+      <p class="nips-byline">Justus Meyer zu Bexten</p>
+      <p class="nips-affil"><a href="https://scads.ai/" target="_blank" rel="noopener">ScaDS.AI Dresden/Leipzig</a> · <a href="https://www.cbs.mpg.de/methods-and-development-groups/neural-data-science-and-statistical-computing" target="_blank" rel="noopener">Neural Data Science and Statistical Computing, MPI for Human Cognitive and Brain Sciences</a></p>
+    </header>
+    <div class="nips-center">
     <div class="nips-panel">
     {{- range $i, $p := $projects }}
     {{- $links := .links | default dict }}
     <section class="nips-card"{{ with .id }} id="{{ . }}"{{ end }} style="--i: {{ $i }}">
+      {{- with .kicker }}<p class="nips-kicker">{{ . }}</p>{{ end }}
       <h2>{{ .title }}</h2>
       <div class="nips-links">
         {{- range $k := slice "demo" "publication" "code" }}{{ with index $links $k }}
@@ -36,11 +48,30 @@
     {{- with .only }}
     <a class="nips-all" href="{{ "/nips/" | relLangURL }}">All projects →</a>
     {{- end }}
-    <footer class="nips-social">
+    </div>
+    <nav class="nips-social" aria-label="Elsewhere">
       {{- range site.Params.socialIcons }}
       <a href="{{ trim .url " " | safeURL }}" target="_blank" rel="noopener noreferrer me" title="{{ (.title | default .name) | title }}" aria-label="{{ (.title | default .name) | title }}">{{ partial "svg.html" . }}</a>
       {{- end }}
       <a href="{{ "/" | relLangURL }}" title="Website" aria-label="Website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></a>
+    </nav>
+    </div>
+    <footer class="nips-partners">
+      <section class="nips-partner-group" aria-labelledby="nips-coop">
+        <h3 id="nips-coop">In cooperation with</h3>
+        <div class="nips-partner-logos">
+          <a href="https://www.uni-leipzig.de/" target="_blank" rel="noopener"><img class="nips-logo--ul" src="/assets/nips/logo-uni-leipzig.png" alt="Universität Leipzig" width="1000" height="353" loading="lazy"></a>
+          <a href="https://tu-dresden.de/" target="_blank" rel="noopener"><img class="nips-logo--tud" src="/assets/nips/logo-tu-dresden.png" alt="Technische Universität Dresden" width="471" height="159" loading="lazy"></a>
+        </div>
+      </section>
+      <section class="nips-partner-group" aria-labelledby="nips-fund">
+        <h3 id="nips-fund">Funded by</h3>
+        <div class="nips-partner-logos">
+          <img class="nips-logo--bmbf" src="/assets/nips/logo-bmbf.jpg" alt="Bundesministerium für Forschung, Technologie und Raumfahrt" width="657" height="263" loading="lazy">
+          <img class="nips-logo--sachsen" src="/assets/nips/logo-sachsen.png" alt="Freistaat Sachsen" width="162" height="244" loading="lazy">
+        </div>
+      </section>
+      <p class="nips-funding-note" lang="de">Diese Maßnahme wird gefördert durch die Bundesregierung aufgrund eines Beschlusses des Deutschen Bundestages. Diese Maßnahme wird mitfinanziert durch Steuermittel auf der Grundlage des von den Abgeordneten des Sächsischen Landtags beschlossenen Haushaltes.</p>
     </footer>
   </main>
 </body>

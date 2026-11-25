@@ -1,13 +1,16 @@
 # NeurIPS landing page (/nips/) — one block per project: title + buttons.
 #   id     page slug → /nips/<id>/ (and anchor /nips/#<id> on the overview)
 #          (shortlinks to these pages live in data/shortlinks.yaml)
+#   kicker optional line above the title (e.g. the poster's headline, so visitors recognise it)
 #   title  block heading
 #   links  all optional, empty ones are skipped; shown in this order:
 #            demo         e.g. a Hugging Face Space        → 🤗 Demo
-#            publication  paper URL; arxiv.org → red "arXiv" button, anything else → "Paper"
+#            publication  paper URL; arxiv.org → "arXiv" button, anything else → "Paper"
+#          the first link present is drawn as the filled (primary) button
 #            code         repository                       → GitHub
 
 - id: lrp
+  kicker: "From Clever Hans to Hypotheses"
   title: "Interpreting EEG Foundation Transformers with LRP"
   links:
     demo: https://justusmzb-labram-attnlrp-physiomi.static.hf.space/
