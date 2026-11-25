@@ -26,7 +26,7 @@
         <img class="nips-logo--scads" src="/assets/nips/logo-scads-ai.png" alt="ScaDS.AI Dresden Leipzig" width="1609" height="644">
       </div>
       <p class="nips-event">NeurIPS 2026</p>
-      <p class="nips-byline">Justus Meyer zu Bexten</p>
+      <p class="nips-byline"><a href="{{ "/" | relLangURL }}">Justus Meyer zu Bexten</a></p>
       <p class="nips-affil"><a href="https://scads.ai/" target="_blank" rel="noopener">ScaDS.AI Dresden/Leipzig</a> · <a href="https://www.cbs.mpg.de/methods-and-development-groups/neural-data-science-and-statistical-computing" target="_blank" rel="noopener">Neural Data Science and Statistical Computing, MPI for Human Cognitive and Brain Sciences</a></p>
     </header>
     <div class="nips-center">
@@ -36,6 +36,11 @@
     <section class="nips-card"{{ with .id }} id="{{ . }}"{{ end }} style="--i: {{ $i }}">
       {{- with .kicker }}<p class="nips-kicker">{{ . }}</p>{{ end }}
       <h2>{{ .title }}</h2>
+      {{- with .authors }}
+      <p class="nips-authors">
+        {{- range $j, $a := . }}{{ if $j }}, {{ end }}<span>{{ $a }}</span>{{ end -}}
+      </p>
+      {{- end }}
       <div class="nips-links">
         {{- range $k := slice "demo" "publication" "code" }}{{ with index $links $k }}
         {{- $s := $k }}{{ if eq $k "publication" }}{{ $s = cond (strings.Contains . "arxiv.org") "arxiv" "paper" }}{{ end }}

@@ -1,8 +1,9 @@
 # NeurIPS landing page (/nips/) — one block per project: title + buttons.
 #   id     page slug → /nips/<id>/ (and anchor /nips/#<id> on the overview)
 #          (shortlinks to these pages live in data/shortlinks.yaml)
-#   kicker optional line above the title (e.g. the poster's headline, so visitors recognise it)
+#   kicker optional small line above the title (e.g. the poster's headline, or the first words of a long paper title)
 #   title  block heading
+#   authors optional list, shown under the title in order (no highlighting: the header already names me)
 #   links  all optional, empty ones are skipped; shown in this order:
 #            demo         e.g. a Hugging Face Space        → 🤗 Demo
 #            publication  paper URL; arxiv.org → "arXiv" button, anything else → "Paper"
@@ -12,13 +13,16 @@
 - id: lrp
   kicker: "From Clever Hans to Hypotheses"
   title: "Interpreting EEG Foundation Transformers with LRP"
+  authors: ["Justus Meyer zu Bexten", "Nico Scherf", "Bogdan Franczyk", "Simon M. Hofmann"]
   links:
     demo: https://justusmzb-labram-attnlrp-physiomi.static.hf.space/
     publication: https://arxiv.org/abs/2605.11885
     code: https://github.com/JustusMzB/interpreting_eeg_foundational_transformers_with_lrp
 
 - id: montage
-  title: "Montage Robustness in EEG Foundation Models"
+  kicker: "Representational and Functional"
+  title: "Robustness to Electrode Montages in EEG Foundation Models"
+  authors: ["Jakob Steglich", "Justus Meyer zu Bexten", "Shakiba Moradi", "Laure Ciernik", "Simon M. Hofmann", "Mina Jamshidi Idaji"]
   links:
     publication: https://arxiv.org/abs/2609.36288
     code: ""   # TODO

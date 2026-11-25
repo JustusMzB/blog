@@ -93,12 +93,12 @@
 }
 .nips-byline { margin: .55rem 0 0; font: 400 .95rem/1.4 var(--n-serif); color: var(--n-text); }
 .nips-affil { margin: .15rem 0 0; font: 400 .78rem/1.45 var(--n-serif); color: var(--n-muted); text-wrap: balance; }
-.nips-affil a {
+.nips-byline a, .nips-affil a {
   color: inherit; box-shadow: none; text-decoration: underline;
   text-decoration-color: var(--n-rule); text-decoration-thickness: 1px; text-underline-offset: 2px;
   transition: color .15s ease, text-decoration-color .15s ease;
 }
-.nips-affil a:hover { color: var(--n-blue); text-decoration-color: currentColor; }
+.nips-byline a:hover, .nips-affil a:hover { color: var(--n-blue); text-decoration-color: currentColor; }
 
 .nips-panel { position: relative; }
 .nips-card {
@@ -116,6 +116,10 @@
 }
 .nips-kicker { margin: 0 0 .15rem; font-size: 1.05rem; font-weight: 600; line-height: 1.25; color: var(--n-blue-2); }
 .nips-card h2 { margin: 0 0 1rem; font-size: 1.45rem; line-height: 1.2; }
+.nips-authors {   /* poster's author line: DejaVu Serif */
+  margin: -.45rem 0 1rem; font: 400 .85rem/1.45 var(--n-serif); color: var(--n-muted); text-wrap: balance;
+}
+.nips-authors span { white-space: nowrap; }   /* never break inside a name */
 
 .nips-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 .nips-btn {
