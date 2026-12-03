@@ -26,20 +26,9 @@
   --n-serif: "DejaVu Serif", Georgia, "Times New Roman", serif;
   min-height: 100vh;
   min-height: 100svh;
+  color-scheme: light;   /* always the bright poster look, also in dark mode (see nips-page.html) */
   background: var(--n-bg);
   color: var(--n-text);
-}
-[data-theme="dark"] .nips-body {
-  --n-bg: #0b1820;
-  --n-blue: #7cc0e6;
-  --n-blue-2: #a3d4f0;
-  --n-blue-hover: #a3d4f0;
-  --n-tint: rgba(124, 192, 230, .08);
-  --n-text: #e5edf2;
-  --n-muted: #8fa1ad;
-  --n-rule: rgba(124, 192, 230, .25);
-  --n-on-blue: #0b1820;
-  --n-plexus-opacity: .45;
 }
 
 /* The poster's corner network (vector), tinted by theme via mask */
@@ -82,9 +71,6 @@
 .nips-logos img { display: block; width: auto; max-width: 100%; margin: 0; }
 .nips-logo--mpi { height: 36px; }
 .nips-logo--scads { height: 38px; }
-[data-theme="dark"] .nips-logos {   /* logos are made for white ground */
-  display: inline-flex; background: #fff; padding: .6rem .85rem; border-radius: 6px;
-}
 
 .nips-event {
   margin: 0; padding-bottom: .4rem; border-bottom: 2px solid var(--n-blue);
@@ -161,7 +147,6 @@
   flex: 1 1 100%; margin: 0;
   font-size: .62rem; line-height: 1.4; color: var(--n-muted); opacity: .85;
 }
-[data-theme="dark"] .nips-partner-logos { background: #fff; padding: .4rem .6rem; border-radius: 4px; }
 @media (max-width: 400px) {
   .nips-partners { column-gap: 1.25rem; }
   .nips-partner-logos { gap: .6rem; }
