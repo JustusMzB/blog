@@ -56,7 +56,7 @@
         {{- end }}
 
         {{- /* Local addition: featured publications from data/publications.yaml */}}
-        {{- $featured := where (site.Data.publications | default slice) "featured" true }}
+        {{- $featured := where (hugo.Data.publications | default slice) "featured" true }}
         {{- with $featured }}
         <section class="featured-publications">
             <h2>{{ i18n "pubSelected" | default "Selected Publications" }}</h2>

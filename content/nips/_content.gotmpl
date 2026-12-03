@@ -1,6 +1,6 @@
 {{- /* One page per project in data/nips.yaml → /nips/<id>/ (shortlink /go/<id>/ is added in content/go/).
        build.render must be set explicitly: a partial build map leaves it off (Hugo 0.170). */ -}}
-{{- range $p := site.Data.nips }}
+{{- range $p := hugo.Data.nips }}
   {{- with $p.id }}
   {{- $.AddPage (dict
       "path" .

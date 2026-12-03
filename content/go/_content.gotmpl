@@ -1,6 +1,6 @@
 {{- /* Redirect pages: every entry in data/shortlinks.yaml → /go/<code>/ redirecting to its destination.
        build.render must be set explicitly: a partial build map leaves it off (Hugo 0.170). */ -}}
-{{- range $code, $target := site.Data.shortlinks | default dict }}
+{{- range $code, $target := hugo.Data.shortlinks | default dict }}
   {{- $.AddPage (dict
       "path" (printf "%v" $code)
       "kind" "page"

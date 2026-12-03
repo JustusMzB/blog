@@ -4,8 +4,13 @@
 #   kicker optional small line above the title (e.g. the poster's headline, or the first words of a long paper title)
 #   title  block heading
 #   authors optional list, shown under the title in order (no highlighting: the header already names me)
+#   summary optional one-line fact strip under the authors (e.g. a dataset's size)
+#   featured optional true → also teased as a slim strip on every *other* project page (not on the overview,
+#            which already lists it); the strip links to the project's primary (first) link
+#   teaser   optional hook line on top of that strip (only used with featured)
 #   links  all optional, empty ones are skipped; shown in this order:
 #            demo         e.g. a Hugging Face Space        → 🤗 Demo
+#            data         e.g. a Hugging Face dataset      → Dataset
 #            publication  paper URL; arxiv.org → "arXiv" button, anything else → "Paper"
 #          the first link present is drawn as the filled (primary) button
 #            code         repository                       → GitHub
@@ -26,3 +31,13 @@
   links:
     publication: https://arxiv.org/abs/2609.36288
     code: ""   # TODO
+
+- id: eeg30k
+  kicker: "The largest public EEG corpus to date"
+  title: "EEG 30K Pretraining Corpus"
+  authors: ["Ghazal Mostofi", "Justus Meyer zu Bexten", "Aljoscha Geier", "Bogdan Franczyk", "Nico Scherf"]
+  summary: "30,788 subjects · 30,767 hours · 551 public datasets"
+  featured: true
+  teaser: "Thinking about pretraining, but don't want to gather the data?"
+  links:
+    data: https://huggingface.co/datasets/mpi-cbs-neurodslab/eeg-30k-pretraining-corpus
