@@ -16,17 +16,24 @@
   </p>
   <p class="pub-venue">{{ with .venue }}<em>{{ . }}</em>{{ end }}{{ with .year }}, {{ . }}{{ end }}</p>
   {{- $links := .links | default dict }}
+  {{- $id := printf "pub-%s" (substr (md5 .title) 0 8) }}
   {{- if or $links .abstract .bibtex }}
   <div class="pub-links">
     {{- range $key := $order }}{{ with index $links $key }}
     <a class="pub-link" href="{{ . }}" rel="noopener" target="_blank">{{ index $labels $key }}</a>
     {{- end }}{{ end }}
+    {{- with .abstract }}
+    <button type="button" class="pub-link pub-toggle" aria-expanded="false" aria-controls="{{ $id }}-abstract">{{ i18n "pubAbstract" | default "Abstract" }}</button>
+    {{- end }}
+    {{- with .bibtex }}
+    <button type="button" class="pub-link pub-toggle" aria-expanded="false" aria-controls="{{ $id }}-bibtex">BibTeX</button>
+    {{- end }}
   </div>
   {{- end }}
   {{- with .abstract }}
-  <details class="pub-details"><summary>{{ i18n "pubAbstract" | default "Abstract" }}</summary><p>{{ . }}</p></details>
+  <div class="pub-panel" id="{{ $id }}-abstract" hidden><p>{{ . }}</p></div>
   {{- end }}
   {{- with .bibtex }}
-  <details class="pub-details"><summary>BibTeX</summary><pre><code>{{ . }}</code></pre></details>
+  <div class="pub-panel" id="{{ $id }}-bibtex" hidden><pre><code>{{ . }}</code></pre></div>
   {{- end }}
 </article>

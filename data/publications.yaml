@@ -52,7 +52,7 @@
       url           = {https://arxiv.org/abs/2609.36288}
     }
 
-- title: "From Clever Hans to Scientific Discovery: Interpreting EEG Foundational Transformers with LRP"
+- title: "From Clever Hans to Hypotheses: Interpreting EEG Foundational Transformers with LRP"
   authors:
     - Justus Meyer zu Bexten
     - Nico Scherf
@@ -81,7 +81,7 @@
     discovery potential as the underlying models mature.
   bibtex: |-
     @misc{meyerzubexten2026cleverhans,
-      title         = {From Clever Hans to Scientific Discovery: Interpreting EEG Foundational Transformers with LRP},
+      title         = {From Clever Hans to Hypotheses: Interpreting EEG Foundational Transformers with LRP},
       author        = {Meyer zu Bexten, Justus and Scherf, Nico and Franczyk, Bogdan and Hofmann, Simon M.},
       year          = {2026},
       eprint        = {2605.11885},
