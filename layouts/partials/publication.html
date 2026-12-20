@@ -15,6 +15,9 @@
     {{- end -}}
   </p>
   <p class="pub-venue">{{ with .venue }}<em>{{ . }}</em>{{ end }}{{ with .year }}, {{ . }}{{ end }}</p>
+  {{- with .note }}
+  <p class="pub-note">{{ with .link }}<a href="{{ . }}" rel="noopener" target="_blank">{{ end }}{{ .text }}{{ if .link }}</a>{{ end }}</p>
+  {{- end }}
   {{- $links := .links | default dict }}
   {{- $id := printf "pub-%s" (substr (md5 .title) 0 8) }}
   {{- if or $links .abstract .bibtex }}

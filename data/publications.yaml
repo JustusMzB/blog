@@ -3,7 +3,8 @@
 #
 # Fields: title, authors (list), venue, year, date (YYYY-MM-DD, used for sorting), featured (bool),
 #         links: { arxiv, pdf, doi, code, project, slides, video } — all optional,
-#         abstract (optional, shown collapsed), bibtex (optional, shown collapsed)
+#         abstract (optional, shown collapsed), bibtex (optional, shown collapsed),
+#         note (optional): { short: compact label on the homepage, text: full sentence on /publications/, link: optional URL, e.g. the paper's neurips.cc entry }
 
 - title: "Representational and Functional Robustness to Electrode Montages in EEG Foundation Models"
   authors:
@@ -17,6 +18,10 @@
   year: 2026
   date: 2026-09-28
   featured: true
+  note:
+    short: "NeurIPS 2026 Workshop"
+    text: "Accepted at the NeurIPS 2026 Workshop on Foundation Models for the Brain and Body"
+    link: https://neurips.cc/virtual/2026/loc/sydney/159763
   links:
     arxiv: https://arxiv.org/abs/2609.36288
     pdf: https://arxiv.org/pdf/2609.36288
@@ -62,6 +67,10 @@
   year: 2026
   date: 2026-05-01
   featured: true
+  note:
+    short: "NeurIPS 2026 Workshop"
+    text: "Accepted at the NeurIPS 2026 Workshop on Foundation Models for the Brain and Body"
+    link: https://neurips.cc/virtual/2026/loc/sydney/159766
   links:
     arxiv: https://arxiv.org/abs/2605.11885
     pdf: https://arxiv.org/pdf/2605.11885

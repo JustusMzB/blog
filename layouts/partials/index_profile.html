@@ -60,8 +60,8 @@
         {{- with $featured }}
         <section class="featured-publications">
             <h2>{{ i18n "pubSelected" | default "Selected Publications" }}</h2>
-            <div class="publications">
-            {{- range sort . "date" "desc" }}{{ partial "publication.html" . }}{{ end }}
+            <div class="publications publications--compact">
+            {{- range sort . "date" "desc" }}{{ partial "publication-compact.html" . }}{{ end }}
             </div>
             <a class="pub-all" href="{{ "publications/" | relLangURL }}">{{ i18n "pubAll" | default "All publications" }} →</a>
         </section>

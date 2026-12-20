@@ -1,0 +1,38 @@
+{{- /* Compact entry for the homepage (featured publications). Context: an entry from data/publications.yaml.
+       Three lines: title · abbreviated authors + venue · arXiv/Code + Abstract/BibTeX toggles.
+       /publications/ keeps the full card (publication.html). Toggle script: extend_footer.html. */ -}}
+{{- $me := site.Params.publicationsHighlightName | default "" -}}
+{{- $max := 4 -}}
+{{- $links := .links | default dict -}}
+{{- $id := printf "pubc-%s" (substr (md5 .title) 0 8) -}}
+{{- $n := len .authors -}}
+<article class="publication publication--compact">
+  <h3 class="pub-title">
+    {{- with $links.arxiv | default $links.doi | default $links.pdf }}<a href="{{ . }}" rel="noopener" target="_blank">{{ end -}}
+    {{ .title }}
+    {{- if $links.arxiv | default $links.doi | default $links.pdf }}</a>{{ end -}}
+  </h3>
+  <p class="pub-meta">
+    {{- range $i, $a := first $max .authors -}}
+      {{- if $i }}, {{ end -}}
+      {{- $parts := split $a " " -}}
+      {{- $short := printf "%s. %s" (substr (index $parts 0) 0 1) (delimit (after 1 $parts) " ") -}}
+      {{- if eq $a $me }}<strong>{{ $short }}</strong>{{ else }}{{ $short }}{{ end -}}
+    {{- end -}}
+    {{- if gt $n $max }} <span class="pub-more" title="{{ delimit (after $max .authors) ", " }}">+{{ sub $n $max }}</span>{{ end -}}
+    {{- with .venue }} · <em>{{ . }}</em>{{ end }}{{ with .year }} {{ . }}{{ end -}}
+    {{- with .note }} · {{ with .link }}<a class="pub-note" href="{{ . }}" rel="noopener" target="_blank" title="{{ $.note.text }}">{{ else }}<span class="pub-note" title="{{ .text }}">{{ end }}{{ .short | default .text }}{{ if .link }}</a>{{ else }}</span>{{ end }}{{ end -}}
+  </p>
+  <div class="pub-links">
+    {{- with $links.arxiv }}<a class="pub-link" href="{{ . }}" rel="noopener" target="_blank">arXiv</a>{{ end }}
+    {{- with $links.code }}<a class="pub-link" href="{{ . }}" rel="noopener" target="_blank">Code</a>{{ end }}
+    {{- with .abstract }}<button type="button" class="pub-link pub-toggle" aria-expanded="false" aria-controls="{{ $id }}-abstract">{{ i18n "pubAbstract" | default "Abstract" }}</button>{{ end }}
+    {{- with .bibtex }}<button type="button" class="pub-link pub-toggle" aria-expanded="false" aria-controls="{{ $id }}-bibtex">BibTeX</button>{{ end }}
+  </div>
+  {{- with .abstract }}
+  <div class="pub-panel" id="{{ $id }}-abstract" hidden><p>{{ . }}</p></div>
+  {{- end }}
+  {{- with .bibtex }}
+  <div class="pub-panel" id="{{ $id }}-bibtex" hidden><pre><code>{{ . }}</code></pre></div>
+  {{- end }}
+</article>

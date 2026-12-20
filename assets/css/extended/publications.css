@@ -38,3 +38,20 @@
 .recent-post-summary { margin: .25rem 0 0; font-size: .9rem; color: var(--secondary); line-height: 1.5; }
 .recent-posts .pub-all { display: block; text-align: center; margin-top: 1rem; font-size: .95rem; }
 @media (max-width: 500px) { .recent-post { flex-direction: column; gap: .15rem; } }
+
+/* Homepage: compact featured publications (layouts/partials/publication-compact.html) —
+   a plain list with dividers like "Recent Posts", three lines per entry */
+.publications--compact { gap: 0; border-top: 1px solid var(--border); }
+.publication--compact { background: none; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; padding: .8rem .25rem; }
+.publication--compact .pub-title { margin-bottom: .2rem; }
+.publication--compact .pub-meta { margin: 0; font-size: .85rem; color: var(--secondary); line-height: 1.5; }
+.publication--compact .pub-meta strong { color: var(--primary); }
+.publication--compact .pub-more { cursor: help; }
+.publication--compact .pub-links { margin-top: .45rem; }
+.publication--compact .pub-panel { border-top: 0; padding-top: 0; }
+
+/* Publication notes (e.g. workshop acceptance) */
+.publication .pub-note { color: var(--primary); }
+.publication p.pub-note { margin: .15rem 0 0; font-size: .88rem; }
+.publication a.pub-note { box-shadow: 0 1px 0 var(--secondary); text-decoration: none; }
+.publication a.pub-note:hover { box-shadow: 0 1px 0 var(--primary); }
