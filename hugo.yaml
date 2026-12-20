@@ -87,6 +87,12 @@ languages:
           name: "Tags"
           pageRef: "/tags"
           weight: 30
+markup:
+  goldmark:
+    parser:
+      attribute:
+        block: true  # allows {#id} anchors on paragraphs/lists
+
 deployment:
   targets:
     - name: "aws-s3-de"
