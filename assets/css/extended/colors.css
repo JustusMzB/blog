@@ -1,0 +1,27 @@
+/* Site colours: one neutral background per mode, pure greys without tint.
+   Overrides PaperMod's variables (themes/paper-mod/assets/css/core/theme-vars.css).
+   The NeurIPS pages use their own --n-* variables and are unaffected. */
+
+:root {
+  --theme: #ffffff;
+  --entry: #ffffff;
+  --border: #e8e8e8;
+}
+
+:root[data-theme="dark"] {
+  --theme: #121212;
+  --entry: #1a1a1a;
+  --primary: #ececec;
+  --secondary: #9a9a9a;
+  --tertiary: #3a3a3a;
+  --content: #d4d4d4;
+  --code-block-bg: #1a1a1a;
+  --code-bg: #222222;
+  --border: #2a2a2a;
+}
+
+/* PaperMod paints list pages (home, /posts/, tags) grey in light mode; use the page background everywhere */
+.list,
+[data-theme="dark"] .list {
+  background: var(--theme);
+}

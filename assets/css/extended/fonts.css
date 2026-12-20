@@ -1,0 +1,50 @@
+/* Site typography: Merriweather headings, Roboto Light body.
+   Self-hosted, unmodified Latin woff2 files from Fontsource 5.3.1 (@fontsource/merriweather, @fontsource/roboto),
+   SIL Open Font License 1.1 — see static/fonts/LICENSE-*.txt.
+   Scoped to body:not(.nips-body) so the NeurIPS pages keep their own poster typography. */
+
+@font-face {
+  font-family: "Merriweather";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/merriweather-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/roboto-latin-300-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/roboto-latin-300-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/roboto-latin-600-normal.woff2") format("woff2");
+}
+
+body:not(.nips-body) {
+  font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-weight: 300;
+}
+
+/* Bold text in the body: Roboto SemiBold */
+body:not(.nips-body) :is(strong, b) {
+  font-weight: 600;
+}
+
+body:not(.nips-body) :is(h1, h2, h3, h4, h5, h6,
+  .logo > a, .post-title, .entry-header h2, .home-info h1, .profile_inner h1, .page-header h1,
+  .recent-post-title) {
+  font-family: "Merriweather", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
