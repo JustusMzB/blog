@@ -1,12 +1,22 @@
 baseURL: "https://www.justusmzb.de/"
 theme: "paper-mod"
 
+module:
+  hugoVersion:
+    min: "0.158.0"   # required by PaperMod
+
 defaultContentLanguage: "en"
-sitemap: true
 
 params:
   publicationsHighlightName: "Justus Meyer zu Bexten"
   homeRecentPosts: 5   # number of posts listed on the homepage
+  profileMode:       # per-language subtitle: see languages
+    enabled: true
+    title: "Justus Meyer zu Bexten"
+    imageUrl: "profile.jpg"
+    imageTitle: "Justus Meyer zu Bexten"
+    imageWidth: 450   # 3x the displayed 150px, for high-DPI screens
+    imageHeight: 450
   assets:
     favicon: "assets/favicon.ico"
   socialIcons:
@@ -30,13 +40,7 @@ languages:
         Title: "Welcome!"
         Content: "This is the Webpage of Justus Meyer zu Bexten. Exists mostly for my own entertainment :D"
       profileMode:
-        enabled: true
-        title: "Justus Meyer zu Bexten"
         subtitle: "PhD student at [ScaDS.AI](https://scads.ai/) Leipzig & [MPI CBS](https://www.cbs.mpg.de/methods-and-development-groups/neural-data-science-and-statistical-computing) · Deep learning for neural data & time series"
-        imageUrl: "profile.jpg"
-        imageTitle: "Justus Meyer zu Bexten"
-        imageWidth: 150
-        imageHeight: 150
     menu:
       main:
         - identifier: "about"
@@ -66,11 +70,7 @@ languages:
         Title: "Willkommen!"
         Content: "Die Webseite von Justus Meyer zu Bexten. Existiert vor allem zu meiner Unterhaltung :D"
       profileMode:
-        enabled: true
-        title: "Justus Meyer zu Bexten"
         subtitle: "Doktorand am [ScaDS.AI](https://scads.ai/) Leipzig & [MPI CBS](https://www.cbs.mpg.de/methoden-und-entwicklungsgruppen/neuronale-datenwissenschaft-und-statistisches-rechnen) · Deep Learning für neuronale Daten & Zeitreihen"
-        imageUrl: "profile.jpg"
-        imageTitle: "Justus Meyer zu Bexten"
     menu:
       main:
         - identifier: "about"

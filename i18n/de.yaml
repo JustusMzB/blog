@@ -8,3 +8,7 @@
   translation: "Neueste Beiträge"
 - id: postsAll
   translation: "Alle Beiträge"
+- id: menuToggle
+  translation: "Menü"
+- id: themeToggle
+  translation: "Helles/dunkles Design umschalten"

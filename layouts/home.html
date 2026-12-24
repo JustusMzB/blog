@@ -1,0 +1,6 @@
+{{- /* Homepage: PaperMod's profile block, then our own sections. */ -}}
+{{- define "main" }}
+{{ partial "index_profile.html" . }}
+{{ partial "home/publications.html" . }}
+{{ partial "home/posts.html" . }}
+{{- end }}

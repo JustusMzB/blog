@@ -1,4 +1,4 @@
-/* Lightbox for figure.photo (static/js/lightbox.js) */
+/* Lightbox for figure.photo (assets/js/lightbox.js) */
 figure.photo img { height: auto; }
 figure.photo a { box-shadow: none !important; cursor: zoom-in; }
 .lb-open, .lb-open body { overflow: hidden; }
@@ -11,7 +11,7 @@ figure.photo a { box-shadow: none !important; cursor: zoom-in; }
 .lb[hidden] { display: none; }
 @keyframes lb-in { from { opacity: 0; } to { opacity: 1; } }
 .lb__fig { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; padding: 3.5rem 4rem; box-sizing: border-box; height: 100%; justify-content: center; }
-.lb__img { max-width: 100%; max-height: calc(100vh - 9rem); object-fit: contain; border-radius: 4px; margin: 0 !important; }
+.lb__img { max-width: 100%; max-height: calc(100vh - 9rem); max-height: calc(100dvh - 9rem); object-fit: contain; border-radius: 4px; margin: 0 !important; }
 .lb__cap { color: #ddd; font-size: .95rem; margin-top: .75rem; text-align: center; }
 .lb__count { position: absolute; top: 1rem; left: 1.25rem; color: #aaa; font-size: .85rem; }
 .lb__btn {
@@ -65,7 +65,7 @@ figure.photo a { box-shadow: none !important; cursor: zoom-in; }
 .reel__track { display: flex; gap: .4rem; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; padding-bottom: .5rem; }
 .reel__track figure.photo { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
 .reel__track figure.photo a { display: block; }
-.reel__track figure.photo img, .reel__track figure.photo video {
+.reel .reel__track figure.photo img, .reel__track figure.photo video {   /* .reel: outrank PaperMod's img[width][height] */
   height: 210px; width: auto; max-width: none; margin: 0 !important; border-radius: 6px; display: block; object-fit: cover;
 }
 .reel__track figure.photo--thumb img, .reel__track figure.photo--thumb video { width: 210px; aspect-ratio: 1; }
@@ -77,4 +77,4 @@ figure.photo a { box-shadow: none !important; cursor: zoom-in; }
 .reel__btn--next { right: .5rem; }
 
 /* Caption of a single photo (outside a gallery) */
-.post-content figure.photo:not(.photo--thumb) > figcaption { text-align: center; font-weight: 400; }
+.md-content figure.photo:not(.photo--thumb) > figcaption { text-align: center; font-weight: 400; }

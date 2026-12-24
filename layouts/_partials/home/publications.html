@@ -1,0 +1,10 @@
+{{- /* Homepage: featured publications from data/publications.yaml */ -}}
+{{- with where (hugo.Data.publications | default slice) "featured" true }}
+<section class="featured-publications">
+  <h2>{{ i18n "pubSelected" }}</h2>
+  <div class="publications publications--compact">
+  {{- range sort . "date" "desc" }}{{ partial "publication-compact.html" . }}{{ end }}
+  </div>
+  <a class="pub-all" href="{{ "publications/" | relLangURL }}">{{ i18n "pubAll" }} →</a>
+</section>
+{{- end }}

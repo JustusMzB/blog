@@ -1,0 +1,4 @@
+{{- /* Minified, fingerprinted <script defer> for a file in assets/. Context: the path, e.g. "js/lightbox.js". */ -}}
+{{- with resources.Get . | js.Build (dict "minify" true) | fingerprint -}}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end -}}

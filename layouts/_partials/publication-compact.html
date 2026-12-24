@@ -1,6 +1,6 @@
 {{- /* Compact entry for the homepage (featured publications). Context: an entry from data/publications.yaml.
        Three lines: title · abbreviated authors + venue · arXiv/Code + Abstract/BibTeX toggles.
-       /publications/ keeps the full card (publication.html). Toggle script: extend_footer.html. */ -}}
+       /publications/ keeps the full card (publication.html). Toggle script: assets/js/publications.js. */ -}}
 {{- $me := site.Params.publicationsHighlightName | default "" -}}
 {{- $max := 4 -}}
 {{- $links := .links | default dict -}}

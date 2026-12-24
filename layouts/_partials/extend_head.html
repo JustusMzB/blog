@@ -1,0 +1,14 @@
+{{- /* PaperMod hook, called from head.html: scripts only on the pages that use them.
+       (Not extend_footer.html: the theme caches the footer across pages.) */ -}}
+{{- if or .IsHome (.HasShortcode "publications") }}
+{{ partial "script.html" "js/publications.js" }}
+{{- end }}
+{{- if .HasShortcode "photo" }}
+{{ partial "script.html" "js/lightbox.js" }}
+{{- end }}
+{{- if .HasShortcode "video" }}
+{{ partial "script.html" "js/video-autoplay.js" }}
+{{- end }}
+{{- if .HasShortcode "birthday_processor" }}
+{{ partial "script.html" "js/birthday_processor.js" }}
+{{- end }}

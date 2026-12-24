@@ -1,4 +1,4 @@
-/* Minimal lightbox for figure.photo links (layouts/shortcodes/photo.html).
+/* Minimal lightbox for figure.photo links (layouts/_shortcodes/photo.html).
    Click opens the photo large; arrows / swipe / keys to browse; Esc, × or backdrop to close. */
 (function () {
   "use strict";

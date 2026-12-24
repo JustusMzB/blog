@@ -1,4 +1,4 @@
-// static/js/birthday-processor.js
+// assets/js/birthday_processor.js
 console.log('Birthday Processor: Script loaded');
 document.addEventListener('DOMContentLoaded', function() {
     const fileInput = document.getElementById('file-input');

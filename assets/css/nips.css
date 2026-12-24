@@ -1,4 +1,4 @@
-/* NeurIPS landing page (layouts/partials/nips-page.html) — standalone, phone first.
+/* NeurIPS landing page (layouts/_partials/nips-page.html) — standalone, phone first.
    Visual identity taken from the poster (resources/Poster_Clever_Hans_A1.pptx):
    white ground, MPI/ScaDS deep blue #004B6F, Barlow titles, uppercase Roboto Condensed
    section heads over a rule, the MPI CBS / ScaDS.AI logos, and the poster's network ("plexus") vector graphic
@@ -69,8 +69,9 @@
   margin-bottom: 1.5rem;
 }
 .nips-logos img { display: block; width: auto; max-width: 100%; margin: 0; }
-.nips-logo--mpi { height: 36px; }
-.nips-logo--scads { height: 38px; }
+/* (selectors outrank PaperMod's img[width][height] { height: auto }) */
+.nips-body .nips img[height].nips-logo--mpi { height: 36px; }
+.nips-body .nips img[height].nips-logo--scads { height: 38px; }
 
 .nips-event {
   margin: 0; padding-bottom: .4rem; border-bottom: 2px solid var(--n-blue);
@@ -139,10 +140,10 @@
   color: var(--n-muted);
 }
 .nips-partner-logos { display: inline-flex; align-items: center; gap: .8rem; }
-.nips-partner-logos a { display: block; box-shadow: none; }
+.nips-partner-logos a { display: block; box-shadow: none; padding-block: 3px; }
 .nips-partner-logos img { display: block; width: auto; margin: 0; }
-.nips-logo--ul, .nips-logo--tud { height: 22px; }
-.nips-logo--bmbf, .nips-logo--sachsen { height: 28px; }
+.nips-body .nips img[height].nips-logo--ul, .nips-body .nips img[height].nips-logo--tud { height: 22px; }
+.nips-body .nips img[height].nips-logo--bmbf, .nips-body .nips img[height].nips-logo--sachsen { height: 28px; }
 .nips-funding-note {   /* full row beneath both groups */
   flex: 1 1 100%; margin: 0;
   font-size: .62rem; line-height: 1.4; color: var(--n-muted); opacity: .85;
@@ -150,8 +151,8 @@
 @media (max-width: 400px) {
   .nips-partners { column-gap: 1.25rem; }
   .nips-partner-logos { gap: .6rem; }
-  .nips-logo--ul, .nips-logo--tud { height: 20px; }
-  .nips-logo--bmbf, .nips-logo--sachsen { height: 25px; }
+  .nips-body .nips img[height].nips-logo--ul, .nips-body .nips img[height].nips-logo--tud { height: 20px; }
+  .nips-body .nips img[height].nips-logo--bmbf, .nips-body .nips img[height].nips-logo--sachsen { height: 25px; }
 }
 
 .nips-social {

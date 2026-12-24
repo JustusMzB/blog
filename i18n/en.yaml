@@ -8,3 +8,7 @@
   translation: "Recent Posts"
 - id: postsAll
   translation: "All posts"
+- id: menuToggle
+  translation: "Menu"
+- id: themeToggle
+  translation: "Toggle light/dark theme"

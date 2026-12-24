@@ -1,0 +1,32 @@
+{{- /* Override of PaperMod's header.html (it has no hook for this): one row at every width.
+       On phones the links move into a dropdown (#menu is a native popover, no JS); see assets/css/extended/header.css.
+       #theme-toggle and #menu are used by the theme's footer script, keep the ids. */ -}}
+<header class="header">
+  <nav class="header-nav">
+    <div class="logo"><a href="{{ "" | absLangURL }}" accesskey="h" title="{{ site.Title }} (Alt + H)">{{ site.Title }}</a></div>
+    <div class="logo-switches">
+      <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="{{ i18n "themeToggle" }}">
+        <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      {{- with site.Home.Translations }}
+      <span class="nav-sep" aria-hidden="true">|</span>
+      <ul class="lang-menu">
+        {{- range . }}
+        <li><a href="{{ .Permalink }}" hreflang="{{ .Lang }}" title="{{ .Language.Label }}" aria-label="{{ .Language.Label }}">{{ .Lang | title }}</a></li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </div>
+    <button type="button" class="menu-toggle" popovertarget="menu" aria-label="{{ i18n "menuToggle" }}">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul id="menu" class="menu" popover>
+      {{- $page := . }}
+      {{- range site.Menus.main }}
+      {{- $active := or ($page.IsMenuCurrent "main" .) (eq .URL $page.RelPermalink) }}
+      <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}><span{{ if $active }} class="active"{{ end }}>{{ .Name }}</span></a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>
