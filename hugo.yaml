@@ -21,9 +21,9 @@ params:
 languages:
   en:
     disabled: false
-    languageCode: "en-us"
-    languageDirection: "ltr"
-    languageName: "English"
+    locale: "en-us"
+    direction: "ltr"
+    label: "English"
     title: "JustusMzB"
     params:
       homeInfoParams:
@@ -57,9 +57,9 @@ languages:
           weight: 30
   de:
     disabled: false
-    languageCode: "de-DE"
-    languageDirection: "ltr"
-    languageName: "Deutsch"
+    locale: "de-DE"
+    direction: "ltr"
+    label: "Deutsch"
     title: "JustusMzB"
     params:
       homeInfoParams:
