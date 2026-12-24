@@ -54,7 +54,7 @@ There are no more semester breaks, so I have no long journeys to report either. 
 {{< photo src="images/sydney-surf.jpg" alt="Justus sitting on a wooden fence next to a surfboard" caption="Surfing in Sydney, December 2026." >}}
 {{< /gallery >}}
 
-I am super happy with this year, and especially with the fact that I still feel connected to my friends, despite the workload. There is plenty more that I like to look back on. But it is also clear to me that, in the long run, I will pay for this workload with my health.
+I am super happy with this year, and especially with the fact that I still feel connected to my friends, despite the workload. There is plenty more that I like to look back on. But it is also clear to me that, in the long run, I would pay for a workload like this with my health.
 Next year, I want to find ways to make room for movement in my life. I could, for example, work for a while from a place that lets me surf every day, even if it costs me money. And after the PhD, I would like to have an episode with more clearly bounded working hours, in which I no longer spend the majority of my nights dreaming about work problems.
 
 So there it is, the long answer. Life remains exciting, but that was to be expected. Apologies if I stayed very vague in some places, but in the end, all of this is rather private after all. I think everyone involved knows which part is meant for them :)
