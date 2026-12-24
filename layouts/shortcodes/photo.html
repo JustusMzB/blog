@@ -1,0 +1,16 @@
+{{- /* Page-bundle photo with caption, works for all languages.
+  {{< photo src="images/x.jpg" alt="..." caption="..." >}}
+  Inside {{< gallery >}} it renders as a small square thumbnail (caption shown in the lightbox). */ -}}
+{{- $src := .Get "src" -}}
+{{- $inGallery := and .Parent (eq .Parent.Name "gallery") -}}
+{{- with .Page.Resources.Get $src -}}
+{{- $img := cond $inGallery (.Fill "360x360 q75 Center") (.Fit "1200x1200 q80") -}}
+<figure class="photo{{ if $inGallery }} photo--thumb{{ end }}">
+  <a href="{{ .RelPermalink }}" title="{{ $.Get "caption" }}">
+    <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Get "alt" }}" loading="lazy">
+  </a>
+  {{- with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- else -}}
+{{- errorf "photo: %q not found in page bundle of %s" $src .Page.File.Path -}}
+{{- end -}}

@@ -1,0 +1,45 @@
+/* Lightbox for figure.photo (static/js/lightbox.js) */
+figure.photo a { box-shadow: none !important; cursor: zoom-in; }
+.lb-open, .lb-open body { overflow: hidden; }
+.lb {
+  position: fixed; inset: 0; z-index: 10000;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(10, 10, 12, .97);
+  animation: lb-in .18s ease-out;
+}
+.lb[hidden] { display: none; }
+@keyframes lb-in { from { opacity: 0; } to { opacity: 1; } }
+.lb__fig { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; padding: 3.5rem 4rem; box-sizing: border-box; height: 100%; justify-content: center; }
+.lb__img { max-width: 100%; max-height: calc(100vh - 9rem); object-fit: contain; border-radius: 4px; margin: 0 !important; }
+.lb__cap { color: #ddd; font-size: .95rem; margin-top: .75rem; text-align: center; }
+.lb__count { position: absolute; top: 1rem; left: 1.25rem; color: #aaa; font-size: .85rem; }
+.lb__btn {
+  position: absolute; background: rgba(255,255,255,.08); color: #fff; border: 0; cursor: pointer;
+  width: 3rem; height: 3rem; border-radius: 50%; font-size: 2rem; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+}
+.lb__btn:hover, .lb__btn:focus-visible { background: rgba(255,255,255,.2); outline: none; }
+.lb__close { top: .75rem; right: .75rem; font-size: 1.8rem; }
+.lb__prev { left: .75rem; top: 50%; transform: translateY(-50%); }
+.lb__next { right: .75rem; top: 50%; transform: translateY(-50%); }
+.lb--single .lb__prev, .lb--single .lb__next { display: none; }
+@media (max-width: 600px) {
+  .lb__fig { padding: 3.5rem .5rem 2.5rem; }
+  .lb__prev, .lb__next { top: auto; bottom: .75rem; transform: none; }
+}
+
+/* Thumbnail strips ({{< gallery >}}) */
+.gallery {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: .4rem; margin: 1rem 0 1.75rem;
+}
+.gallery figure.photo--thumb { margin: 0; }
+.gallery .photo--thumb img {
+  width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
+  border-radius: 6px; margin: 0 !important; display: block;
+  transition: transform .15s ease, filter .15s ease;
+}
+.gallery .photo--thumb a:hover img { transform: scale(1.03); filter: brightness(1.08); }
+.gallery .photo--thumb figcaption {   /* kept for the lightbox + screen readers */
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
