@@ -50,7 +50,7 @@ There are no more semester breaks, so I have no long journeys to report either. 
 {{< photo src="images/portugal-beach.jpg" alt="Justus standing on a beach with his feet in the water" caption="Ericeira, Portugal, June 2026." >}}
 {{< photo src="images/forest-hike.jpg" alt="Justus with his nephew in a carrier on his back, on a forest path by a stream" caption="Hike with my nephew." >}}
 {{< photo src="images/camping.jpg" alt="Justus spreading out a sleeping bag on a meadow, with an off-road vehicle behind him" caption="Camping, November 2026." >}}
-{{< video src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus walking through wintry Germany with his luggage, then arriving at the sunny harbour in Sydney" caption="Leaving Germany, arriving in Sydney." >}}
+{{< clip src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus walking through wintry Germany with his luggage, then arriving at the sunny harbour in Sydney" caption="Leaving Germany, arriving in Sydney." >}}
 {{< photo src="images/sydney-surf.jpg" alt="Justus sitting on a wooden fence next to a surfboard" caption="Surfing in Sydney, December 2026." >}}
 {{< /gallery >}}
 

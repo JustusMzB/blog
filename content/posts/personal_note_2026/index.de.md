@@ -50,7 +50,7 @@ Semesterferien etc. gibt es jetzt nicht mehr, also kann ich auch von keinen lang
 {{< photo src="images/portugal-beach.jpg" alt="Justus steht am Strand mit den Füßen im Wasser" caption="Ericeira, Portugal, Juni 2026." >}}
 {{< photo src="images/forest-hike.jpg" alt="Justus mit seinem Neffen in der Rückentrage auf einem Waldweg an einem Bach" caption="Wanderung mit meinem Neffen." >}}
 {{< photo src="images/camping.jpg" alt="Justus breitet auf einer Wiese einen Schlafsack aus, dahinter ein Geländewagen" caption="Camping, November 2026." >}}
-{{< video src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus läuft mit Gepäck durch das winterliche Deutschland und kommt im sonnigen Hafen von Sydney an" caption="Abreise in Deutschland, Ankunft in Sydney." >}}
+{{< clip src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus läuft mit Gepäck durch das winterliche Deutschland und kommt im sonnigen Hafen von Sydney an" caption="Abreise in Deutschland, Ankunft in Sydney." >}}
 {{< photo src="images/sydney-surf.jpg" alt="Justus sitzt neben einem Surfbrett auf einem Holzzaun" caption="Surfen in Sydney, Dezember 2026." >}}
 {{< /gallery >}}
 

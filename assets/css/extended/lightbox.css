@@ -48,7 +48,7 @@ figure.photo a { box-shadow: none !important; cursor: zoom-in; }
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
 }
 
-/* Video tiles ({{< video >}} inside {{< gallery >}}) */
+/* Video tiles ({{< clip >}} inside {{< gallery >}}) */
 .lb__img[hidden] { display: none; }
 .photo--video a { position: relative; display: block; cursor: pointer; }
 .photo--video video { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 80%; border-radius: 6px; display: block; }

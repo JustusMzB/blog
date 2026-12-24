@@ -24,7 +24,7 @@ All of it with the many people I met along the way. They get [their own section]
 
 ## NeurIPS Sydney
 
-{{< video src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus walking through wintry Germany with his luggage, then arriving at the sunny harbour in Sydney" caption="Leaving Germany, arriving in Sydney." width="360" >}}
+{{< clip src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus walking through wintry Germany with his luggage, then arriving at the sunny harbour in Sydney" caption="Leaving Germany, arriving in Sydney." width="360" >}}
 
 I closed the year at NeurIPS Sydney with [two accepted contributions](/nips/), and a state-of-the-art EEG pretraining corpus in tow:
 

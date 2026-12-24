@@ -24,7 +24,7 @@ All das kam mit [vielen tollen Menschen](#danke) zustande, die ich auf dem Weg k
 
 ## NeurIPS Sydney
 
-{{< video src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus läuft mit Gepäck durch das winterliche Deutschland und kommt im sonnigen Hafen von Sydney an" caption="Abreise in Deutschland, Ankunft in Sydney." width="360" >}}
+{{< clip src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus läuft mit Gepäck durch das winterliche Deutschland und kommt im sonnigen Hafen von Sydney an" caption="Abreise in Deutschland, Ankunft in Sydney." width="360" >}}
 
 Das Jahr habe ich auf der NeurIPS in Sydney abgeschlossen, mit [zwei angenommenen Beiträgen](/nips/) und einem SOTA-EEG-Pretraining-Korpus im Gepäck:
 
