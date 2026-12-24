@@ -17,18 +17,5 @@ The Website is built using [Hugo](https://gohugo.io/), a static site generator, 
    `hugo --gc --minify --cleanDestinationDir -d /tmp/site && hugo deploy --target aws-s3-de -d /tmp/site --dryRun` (then again without `--dryRun`)
 
 ## Structure
-The theme in `themes/paper-mod` is an unmodified submodule: never edit files in there. Everything of our own lives outside it:
-
-| Path | What |
-|---|---|
-| `layouts/home.html`, `layouts/_partials/home/` | Homepage: theme profile block, then publications and recent posts |
-| `layouts/_partials/header.html` | The only theme template we override (one-row header with a phone menu) |
-| `layouts/_partials/extend_head.html` | Theme hook: loads scripts only on the pages that need them |
-| `layouts/nips/`, `layouts/go/` | Standalone NeurIPS pages and shortlink redirects |
-| `layouts/_shortcodes/` | `photo`, `gallery`, `reel`, `video`, `publications`, `birthday_processor` |
-| `assets/css/extended/` | Our CSS, appended to the theme's bundle on every page |
-| `assets/css/scadsai.css`, `static/assets/scadsai/` | ScaDS.AI style (own interpretation of the scads.ai look), used by the NeurIPS pages |
-| `assets/js/` | Scripts, loaded per page |
-| `data/` | Publications, NeurIPS projects, shortlinks |
-
-After updating the theme (`git submodule update --remote themes/paper-mod`), compare `header.html` with the theme's version.
+The theme in `themes/paper-mod` is an unmodified submodule: never edit files in there.
+Everything of our own lives outside it and is listed in [CUSTOMIZATIONS.md](CUSTOMIZATIONS.md), including how to update the theme.
