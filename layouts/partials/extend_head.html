@@ -1,3 +1,6 @@
 {{- if .HasShortcode "photo" }}
 <script src="{{ "js/lightbox.js" | relURL }}" defer></script>
 {{- end }}
+{{- if .HasShortcode "video" }}
+<script src="{{ "js/video-autoplay.js" | relURL }}" defer></script>
+{{- end }}

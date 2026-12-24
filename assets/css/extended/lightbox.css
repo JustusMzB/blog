@@ -1,4 +1,5 @@
 /* Lightbox for figure.photo (static/js/lightbox.js) */
+figure.photo img { height: auto; }
 figure.photo a { box-shadow: none !important; cursor: zoom-in; }
 .lb-open, .lb-open body { overflow: hidden; }
 .lb {
@@ -28,11 +29,14 @@ figure.photo a { box-shadow: none !important; cursor: zoom-in; }
   .lb__prev, .lb__next { top: auto; bottom: .75rem; transform: none; }
 }
 
-/* Thumbnail strips ({{< gallery >}}) */
-.gallery {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-  gap: .4rem; margin: 1rem 0 1.75rem;
+/* Tiles ({{< gallery >}}): three per row, two on phones, last row centred, any number of items */
+.gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: 1rem 0 1.75rem; }
+.gallery > figure { flex: 0 0 calc((100% - .8rem) / 3 - .1px); }
+@media (min-width: 601px) {   /* exactly four: 2 x 2 instead of 3 + 1, same tile size */
+  .gallery:has(> figure:nth-of-type(4):last-of-type) { padding-inline: calc((100% - .8rem) / 6); }
+  .gallery:has(> figure:nth-of-type(4):last-of-type) > figure { flex-basis: calc((100% - .4rem) / 2 - .1px); }
 }
+@media (max-width: 600px) { .gallery > figure { flex-basis: calc((100% - .4rem) / 2 - .1px); } }
 .gallery figure.photo--thumb { margin: 0; }
 .gallery .photo--thumb img {
   width: 100%; height: auto; aspect-ratio: 1; object-fit: cover;
@@ -43,3 +47,34 @@ figure.photo a { box-shadow: none !important; cursor: zoom-in; }
 .gallery .photo--thumb figcaption {   /* kept for the lightbox + screen readers */
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
 }
+
+/* Video tiles ({{< video >}} inside {{< gallery >}}) */
+.lb__img[hidden] { display: none; }
+.photo--video a { position: relative; display: block; cursor: pointer; }
+.photo--video video { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 80%; border-radius: 6px; display: block; }
+.photo--video a.is-playing::after { display: none; }
+.photo--video a::after {
+  content: ""; position: absolute; inset: 0; margin: auto; width: 3.5rem; height: 3.5rem; border-radius: 50%;
+  background: rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/60% no-repeat;
+  pointer-events: none;
+}
+
+/* Scrollable strip ({{< reel >}}) */
+.reel { min-height: 218px; margin: 0 0 1.75rem; }
+.reel__view { position: relative; }
+.reel__track { display: flex; gap: .4rem; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; padding-bottom: .5rem; }
+.reel__track figure.photo { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
+.reel__track figure.photo a { display: block; }
+.reel__track figure.photo img, .reel__track figure.photo video {
+  height: 210px; width: auto; max-width: none; margin: 0 !important; border-radius: 6px; display: block; object-fit: cover;
+}
+.reel__track figure.photo--thumb img, .reel__track figure.photo--thumb video { width: 210px; aspect-ratio: 1; }
+.reel__track figcaption { display: none; }
+.reel__btn { position: absolute; top: 105px; transform: translateY(-50%); width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%; background: rgba(0,0,0,.55); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 1; }
+.reel__btn:hover, .reel__btn:focus-visible { background: rgba(0,0,0,.8); }
+.reel__btn[hidden] { display: none; }
+.reel__btn--prev { left: .5rem; }
+.reel__btn--next { right: .5rem; }
+
+/* Caption of a single photo (outside a gallery) */
+.post-content figure.photo:not(.photo--thumb) > figcaption { text-align: center; font-weight: 400; }

@@ -1,11 +1,13 @@
 {{- /* Page-bundle photo with caption, works for all languages.
-  {{< photo src="images/x.jpg" alt="..." caption="..." >}}
-  Inside {{< gallery >}} it renders as a small square thumbnail (caption shown in the lightbox). */ -}}
+  {{< photo src="images/x.jpg" alt="..." caption="..." width="480" >}}  (width optional, in px)
+  Inside {{< gallery >}} it renders as a small square thumbnail (caption shown in the lightbox);
+  anchor="Top" etc. sets which part the square crop keeps. */ -}}
 {{- $src := .Get "src" -}}
+{{- $anchor := .Get "anchor" | default "Center" -}}
 {{- $inGallery := and .Parent (eq .Parent.Name "gallery") -}}
 {{- with .Page.Resources.Get $src -}}
-{{- $img := cond $inGallery (.Fill "360x360 q75 Center") (.Fit "1200x1200 q80") -}}
-<figure class="photo{{ if $inGallery }} photo--thumb{{ end }}">
+{{- $img := cond $inGallery (.Fill (printf "600x600 q75 %s" $anchor)) (.Fit "1600x1200 q80") -}}
+<figure class="photo{{ if $inGallery }} photo--thumb{{ end }}"{{ with $.Get "width" }} style="max-width:{{ . }}px;margin-inline:auto"{{ end }}>
   <a href="{{ .RelPermalink }}" title="{{ $.Get "caption" }}">
     <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Get "alt" }}" loading="lazy">
   </a>

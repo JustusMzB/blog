@@ -24,6 +24,8 @@ All of it with the many people I met along the way. They get [their own section]
 
 ## NeurIPS Sydney
 
+{{< video src="/germany_to_sydney_2026.mp4" poster="/germany_to_sydney_2026_poster.jpg" label="Justus walking through wintry Germany with his luggage, then arriving at the sunny harbour in Sydney" caption="Leaving Germany, arriving in Sydney." width="360" >}}
+
 I closed the year at NeurIPS Sydney with [two accepted contributions](/nips/), and a state-of-the-art EEG pretraining corpus in tow:
 
 - **[From Clever Hans to Hypotheses: Interpreting EEG Foundational Transformers with LRP](/nips/lrp/)** ([arXiv](https://arxiv.org/abs/2605.11885), [code](https://github.com/JustusMzB/interpreting_eeg_foundational_transformers_with_lrp), [🤗 demo](https://justusmzb-labram-attnlrp-physiomi.static.hf.space/)). We use attention-aware layer-wise relevance propagation to look inside EEG foundation models. It both exposes "Clever Hans" shortcuts, where a motor-imagery model leans on eye movements instead of motor activity, and surfaces new, biologically plausible hypotheses.

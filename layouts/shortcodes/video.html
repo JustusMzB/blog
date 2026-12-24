@@ -1,0 +1,19 @@
+{{- /* Self-hosted video from static/.
+  {{< video src="/x.mp4" poster="/x.jpg" caption="..." label="..." width="360" >}}
+  Inside {{< gallery >}} it renders as a square tile that opens in the lightbox.
+  Plays muted in a loop while visible (static/js/video-autoplay.js). */ -}}
+{{- if and .Parent (eq .Parent.Name "gallery") -}}
+<figure class="photo photo--thumb photo--video">
+  <a href="{{ .Get "src" | relURL }}" data-video title="{{ .Get "caption" }}">
+    <video data-autoplay muted loop playsinline preload="none" src="{{ .Get "src" | relURL }}" poster="{{ .Get "poster" | relURL }}" aria-label="{{ .Get "label" }}"></video>
+  </a>
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- else -}}
+<figure class="align-center video">
+  <video data-autoplay controls muted loop playsinline preload="none" poster="{{ .Get "poster" | relURL }}" aria-label="{{ .Get "label" }}" style="width:100%;max-width:{{ .Get "width" | default "480" }}px;height:auto;border-radius:var(--radius)">
+    <source src="{{ .Get "src" | relURL }}" type="video/mp4">
+  </video>
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- end -}}
