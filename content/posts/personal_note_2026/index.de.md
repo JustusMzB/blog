@@ -55,7 +55,7 @@ Semesterferien etc. gibt es jetzt nicht mehr, also kann ich auch von keinen lang
 {{< /gallery >}}
 
 Ich bin super zufrieden mit dem Jahr, insbesondere damit, dass ich mich mit meinen Freunden trotz des Pensums weiterhin verbunden fühle. Auch sonst gibt es viel Schönes, auf das ich gerne zurückblicke. Aber mir ist auch klar, dass ich für ein solches Pensum langfristig mit meiner Gesundheit bezahlen würde.
-Ich möchte nächstes Jahr Wege finden, Raum für Bewegung in meinem Leben einzubauen. Ich könnte z.B. für eine Weile von einem Ort aus arbeiten, der mir tägliches Surfen ermöglicht, auch wenn es mich Geld kostet. Und nach der Doktorarbeit möchte ich gerne eine Episode mit klarer eingegrenzten Arbeitszeiten haben, in der ich nicht mehr die Mehrheit der Nächte von Arbeits-Problemen träume.
+Ich möchte nächstes Jahr Wege finden, Raum für Bewegung in meinem Leben einzubauen. Ich könnte z.B. für eine Weile von einem Ort aus arbeiten, der mir tägliches Surfen ermöglicht, auch wenn es mich Geld kostet.
 
 Jetzt gibt es also die lange Antwort. Es bleibt auch weiter spannend im Leben, aber das war ja zu erwarten. Verzeihung, wenn ich bei manchem sehr vage geblieben bin, aber letztendlich ist all das doch durchaus privat. Ich denke, alle Beteiligten wissen Bescheid, welcher Teil an sie gerichtet ist :)
 
