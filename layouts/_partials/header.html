@@ -4,6 +4,13 @@
 <header class="header">
   <nav class="header-nav">
     <div class="logo"><a href="{{ "" | absLangURL }}" accesskey="h" title="{{ site.Title }} (Alt + H)">{{ site.Title }}</a></div>
+    <ul id="menu" class="menu" popover>
+      {{- $page := . }}
+      {{- range site.Menus.main }}
+      {{- $active := or ($page.IsMenuCurrent "main" .) (eq .URL $page.RelPermalink) }}
+      <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}><span{{ if $active }} class="active"{{ end }}>{{ .Name }}</span></a></li>
+      {{- end }}
+    </ul>
     <div class="logo-switches">
       <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="{{ i18n "themeToggle" }}">
         <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -21,12 +28,5 @@
     <button type="button" class="menu-toggle" popovertarget="menu" aria-label="{{ i18n "menuToggle" }}">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <ul id="menu" class="menu" popover>
-      {{- $page := . }}
-      {{- range site.Menus.main }}
-      {{- $active := or ($page.IsMenuCurrent "main" .) (eq .URL $page.RelPermalink) }}
-      <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}><span{{ if $active }} class="active"{{ end }}>{{ .Name }}</span></a></li>
-      {{- end }}
-    </ul>
   </nav>
 </header>

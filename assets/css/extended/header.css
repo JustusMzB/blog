@@ -1,13 +1,13 @@
-/* Header (layouts/_partials/header.html): logo · switches · links in one row; below 600px the links are a dropdown. */
+/* Header (layouts/_partials/header.html): logo left, links and switches right, in one row; below 600px the links are a dropdown. */
 .header-nav { flex-wrap: nowrap; align-items: center; }
 .logo { flex-shrink: 0; }
-.logo-switches { flex-wrap: nowrap; margin-inline: -.6rem auto; }
+.logo-switches { flex-wrap: nowrap; margin-right: -.4rem; }   /* optical: cancels the last link's padding */
 .theme-toggle { min-width: 32px; min-height: 44px; justify-content: center; }
 .menu-toggle { display: none; }
 
 /* Wide: undo the browser's popover styles, the list is a normal row */
 .menu[popover] {
-  position: static; width: auto; height: auto; margin: 0; padding: 0; border: 0;
+  position: static; width: auto; height: auto; margin: 0 0 0 auto; padding: 0; border: 0;
   background: none; color: inherit;
 }
 
@@ -19,7 +19,7 @@
     .menu[popover]:not(:popover-open) { display: none; }
     .menu:popover-open {
       position: absolute; inset: calc(var(--header-height) - 4px) var(--gap) auto auto;
-      flex-direction: column; min-width: 11rem; padding: .35rem 0;
+      flex-direction: column; margin: 0; min-width: 11rem; padding: .35rem 0;
       background: var(--entry); border: 1px solid var(--border); border-radius: var(--radius);
       box-shadow: 0 8px 24px rgba(0, 0, 0, .14);
     }
