@@ -27,7 +27,8 @@ The theme in `themes/paper-mod` is an unmodified submodule: never edit files in 
 | `layouts/nips/`, `layouts/go/` | Standalone NeurIPS pages and shortlink redirects |
 | `layouts/_shortcodes/` | `photo`, `gallery`, `reel`, `video`, `publications`, `birthday_processor` |
 | `assets/css/extended/` | Our CSS, appended to the theme's bundle on every page |
-| `assets/css/nips.css`, `assets/js/` | CSS and scripts loaded per page |
+| `assets/css/scadsai.css`, `static/assets/scadsai/` | ScaDS.AI style (own interpretation of the scads.ai look), used by the NeurIPS pages |
+| `assets/js/` | Scripts, loaded per page |
 | `data/` | Publications, NeurIPS projects, shortlinks |
 
 After updating the theme (`git submodule update --remote themes/paper-mod`), compare `header.html` with the theme's version.

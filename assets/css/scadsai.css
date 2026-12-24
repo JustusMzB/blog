@@ -1,0 +1,202 @@
+/* ScaDS.AI style: my interpretation of the scads.ai visual language. Standalone pages, phone first.
+   Used by the NeurIPS pages (layouts/nips/baseof.html, layouts/_partials/nips-page.html).
+   Visual identity taken from the poster (resources/Poster_Clever_Hans_A1.pptx):
+   white ground, MPI/ScaDS deep blue #004B6F, Barlow titles, uppercase Roboto Condensed
+   section heads over a rule, the MPI CBS / ScaDS.AI logos, and the poster's network ("plexus") vector graphic
+   in the top-right corner (static/assets/scadsai/plexus.svg, from the slide master). */
+@font-face { font-family: "Barlow"; font-weight: 600; font-display: swap; src: url("/assets/scadsai/barlow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 700; font-display: swap; src: url("/assets/scadsai/barlow-latin-700-normal.woff2") format("woff2"); }
+/* DejaVu Serif (Bitstream Vera licence), Latin subset — the poster's author line */
+@font-face { font-family: "DejaVu Serif"; font-weight: 400; font-display: swap; src: local("DejaVu Serif"), url("/assets/scadsai/dejavu-serif-latin-400.woff") format("woff"); }
+@font-face { font-family: "Roboto Condensed"; font-weight: 400; font-display: swap; src: url("/assets/scadsai/roboto-condensed-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Roboto Condensed"; font-weight: 500; font-display: swap; src: url("/assets/scadsai/roboto-condensed-latin-500-normal.woff2") format("woff2"); }
+
+.scadsai-body {
+  --scadsai-bg: #fff;
+  --scadsai-blue: #004b6f;        /* poster: titles, section heads, rules */
+  --scadsai-blue-2: #1375ac;      /* poster: highlighted text */
+  --scadsai-blue-hover: #003a57;
+  --scadsai-tint: #eef4f8;
+  --scadsai-text: #1a1a1a;
+  --scadsai-muted: #5b6770;
+  --scadsai-rule: rgba(0, 75, 111, .18);
+  --scadsai-on-blue: #fff;
+  --scadsai-plexus-opacity: 1;
+  --scadsai-title: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --scadsai-head: "Roboto Condensed", "Arial Narrow", Arial, sans-serif;
+  --scadsai-serif: "DejaVu Serif", Georgia, "Times New Roman", serif;
+  min-height: 100vh;
+  min-height: 100svh;
+  color-scheme: light;   /* always the bright poster look, also in dark mode (see nips-page.html) */
+  background: var(--scadsai-bg);
+  color: var(--scadsai-text);
+}
+
+/* The poster's corner network (vector), tinted by theme via mask */
+.scadsai-body::before {
+  content: ""; position: fixed; top: 0; right: 0; z-index: 0; pointer-events: none;
+  width: min(72vw, 440px); aspect-ratio: 688 / 633;
+  transform: translate(26%, -30%);   /* push right and up, cropping off-screen, to clear the header logos */
+  background: var(--scadsai-blue);
+  opacity: var(--scadsai-plexus-opacity);
+  -webkit-mask: url("/assets/scadsai/plexus.svg") top right / contain no-repeat;
+          mask: url("/assets/scadsai/plexus.svg") top right / contain no-repeat;
+}
+
+.scadsai {
+  position: relative; z-index: 1;
+  max-width: 560px; margin: 0 auto; padding: 0 16px 1.5rem;
+}
+/* Phone first: the first screen is header (top) · projects (centred in the viewport) · socials (bottom).
+   Rows 1 and 3 share the free space equally, so the project block sits at the viewport's centre
+   whenever the header fits in its half; the cooperation/funding footer follows below the fold. */
+.scadsai-hero {
+  min-height: 100vh; min-height: 100svh; box-sizing: border-box;
+  display: grid; grid-template-rows: 1fr auto 1fr; grid-template-columns: minmax(0, 1fr);
+  padding: 2.5rem 0 1rem;
+}
+.scadsai-hero > .scadsai-head { align-self: start; }
+.scadsai-hero > .scadsai-foot { align-self: end; display: flex; flex-direction: column; gap: 1.25rem; padding-top: 1.5rem; }
+.scadsai-center {
+  display: flex; flex-direction: column; gap: 1rem; text-align: center;
+  padding-block: 1.5rem;
+}
+
+/* Header, like the poster's section heads: uppercase condensed + rule */
+.scadsai-head { animation: scadsai-in .5s cubic-bezier(.2, .7, .2, 1) both; }
+/* Affiliation logos as on the poster's top-left (extracted from the .pptx, unaltered artwork) */
+.scadsai-logos {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.scadsai-logos img { display: block; width: auto; max-width: 100%; margin: 0; }
+/* (selectors outrank PaperMod's img[width][height] { height: auto }) */
+.scadsai-body .scadsai img[height].scadsai-logo--mpi { height: 36px; }
+.scadsai-body .scadsai img[height].scadsai-logo--scads { height: 38px; }
+
+.scadsai-event {
+  margin: 0; padding-bottom: .4rem; border-bottom: 2px solid var(--scadsai-blue);
+  font: 500 1.05rem/1.2 var(--scadsai-head); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--scadsai-blue);
+}
+.scadsai-byline { margin: .55rem 0 0; font: 400 .95rem/1.4 var(--scadsai-serif); color: var(--scadsai-text); }
+.scadsai-affil { margin: .15rem 0 0; font: 400 .78rem/1.45 var(--scadsai-serif); color: var(--scadsai-muted); text-wrap: balance; }
+.scadsai-byline a, .scadsai-affil a {
+  color: inherit; box-shadow: none; text-decoration: underline;
+  text-decoration-color: var(--scadsai-rule); text-decoration-thickness: 1px; text-underline-offset: 2px;
+  transition: color .15s ease, text-decoration-color .15s ease;
+}
+.scadsai-byline a:hover, .scadsai-affil a:hover { color: var(--scadsai-blue); text-decoration-color: currentColor; }
+
+.scadsai-panel { position: relative; }
+.scadsai-card {
+  position: relative;
+  padding: 1.1rem 0 1.3rem;
+  scroll-margin-top: 1rem;
+  animation: scadsai-in .5s cubic-bezier(.2, .7, .2, 1) both;
+  animation-delay: calc(60ms + var(--i, 0) * 90ms);
+}
+.scadsai-card + .scadsai-card { border-top: 1px solid var(--scadsai-rule); }
+.scadsai-card:target { background: var(--scadsai-tint); box-shadow: 0 0 0 .75rem var(--scadsai-tint); border-radius: 2px; }
+.scadsai-kicker, .scadsai-card h2 {
+  font-family: var(--scadsai-title); font-weight: 700; color: var(--scadsai-blue);
+  letter-spacing: -.005em; text-wrap: balance;
+}
+.scadsai-kicker { margin: 0 0 .15rem; font-size: 1.05rem; font-weight: 600; line-height: 1.25; color: var(--scadsai-blue-2); }
+.scadsai-card h2 { margin: 0 0 1rem; font-size: 1.45rem; line-height: 1.2; }
+.scadsai-authors {   /* poster's author line: DejaVu Serif */
+  margin: -.45rem 0 1rem; font: 400 .85rem/1.45 var(--scadsai-serif); color: var(--scadsai-muted); text-wrap: balance;
+}
+.scadsai-authors span { white-space: nowrap; }   /* never break inside a name */
+.scadsai-summary {   /* fact strip, e.g. a dataset's size: condensed caps like the poster's section heads */
+  margin: -.35rem 0 1rem; font: 500 .9rem/1.4 var(--scadsai-head); letter-spacing: .04em; text-transform: uppercase;
+  color: var(--scadsai-blue); text-wrap: balance;
+}
+
+.scadsai-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.scadsai-btn {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .6rem 1rem; border-radius: 4px;
+  border: 1.5px solid var(--scadsai-blue); background: transparent; color: var(--scadsai-blue);
+  font: 500 1rem/1.2 var(--scadsai-head); letter-spacing: .02em;
+  text-decoration: none; box-shadow: none;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+.scadsai-btn:first-child { background: var(--scadsai-blue); color: var(--scadsai-on-blue); }
+.scadsai-btn:hover { background: var(--scadsai-tint); }
+.scadsai-btn:first-child:hover { background: var(--scadsai-blue-hover); border-color: var(--scadsai-blue-hover); }
+.scadsai-btn:focus-visible { outline: 2px solid var(--scadsai-blue-2); outline-offset: 2px; }
+.scadsai-btn svg { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.scadsai-btn svg .fill { fill: currentColor; stroke: none; }
+.scadsai-emoji { font-size: 1.1em; line-height: 1; }
+
+/* Poster footer: "In cooperation with" + "Funded by" (Barlow bold caps, logos from the .pptx) */
+.scadsai-partners {
+  display: flex; flex-wrap: wrap; align-items: flex-start; gap: .6rem 1.75rem;
+  margin-top: 1.5rem; padding-top: .9rem; border-top: 1px solid var(--scadsai-rule);
+  animation: scadsai-in .5s .35s cubic-bezier(.2, .7, .2, 1) both;
+}
+.scadsai-partners h3 {
+  margin: 0 0 .45rem; font: 700 .66rem/1.2 var(--scadsai-title); letter-spacing: .05em; text-transform: uppercase;
+  color: var(--scadsai-muted);
+}
+.scadsai-partner-logos { display: inline-flex; align-items: center; gap: .8rem; }
+.scadsai-partner-logos a { display: block; box-shadow: none; padding-block: 3px; }
+.scadsai-partner-logos img { display: block; width: auto; margin: 0; }
+.scadsai-body .scadsai img[height].scadsai-logo--ul, .scadsai-body .scadsai img[height].scadsai-logo--tud { height: 22px; }
+.scadsai-body .scadsai img[height].scadsai-logo--bmbf, .scadsai-body .scadsai img[height].scadsai-logo--sachsen { height: 28px; }
+.scadsai-funding-note {   /* full row beneath both groups */
+  flex: 1 1 100%; margin: 0;
+  font-size: .62rem; line-height: 1.4; color: var(--scadsai-muted); opacity: .85;
+}
+@media (max-width: 400px) {
+  .scadsai-partners { column-gap: 1.25rem; }
+  .scadsai-partner-logos { gap: .6rem; }
+  .scadsai-body .scadsai img[height].scadsai-logo--ul, .scadsai-body .scadsai img[height].scadsai-logo--tud { height: 20px; }
+  .scadsai-body .scadsai img[height].scadsai-logo--bmbf, .scadsai-body .scadsai img[height].scadsai-logo--sachsen { height: 25px; }
+}
+
+.scadsai-social {
+  display: flex; justify-content: center; gap: 1.1rem; margin-top: .25rem;
+  animation: scadsai-in .5s .25s cubic-bezier(.2, .7, .2, 1) both;
+}
+.scadsai-social a { color: var(--scadsai-muted); box-shadow: none; display: inline-flex; padding: .3rem; transition: color .15s ease; }
+.scadsai-social a:hover { color: var(--scadsai-blue); }
+.scadsai-social svg { width: 20px; height: 20px; }
+
+@keyframes scadsai-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .scadsai-head, .scadsai-card, .scadsai-partners, .scadsai-social { animation: none; }
+  .scadsai-btn { transition: none; }
+}
+
+/* Per-project pages: link back to the overview */
+.scadsai-all {
+  align-self: center; font: 500 .95rem/1.2 var(--scadsai-head); letter-spacing: .02em;
+  color: var(--scadsai-blue); text-decoration: none; box-shadow: none; padding: .25rem 0;
+}
+.scadsai-all:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Featured teaser (data/nips.yaml `featured: true`) on the other project pages: a slim tinted strip below
+   the main card, opened by the project's `teaser` question — visible, but quieter than the project itself
+   (smaller type, no filled button, no border). */
+.scadsai-feature {
+  position: relative; display: grid; gap: .15rem; text-align: left;
+  padding: .75rem 2.4rem .8rem 1rem;
+  background: var(--scadsai-tint); border-radius: 4px;
+  color: var(--scadsai-text); text-decoration: none; box-shadow: none;
+  animation: scadsai-in .5s .3s cubic-bezier(.2, .7, .2, 1) both;
+  transition: background-color .15s ease;
+}
+.scadsai-feature:hover { background: color-mix(in srgb, var(--scadsai-tint), var(--scadsai-blue) 8%); }
+.scadsai-feature:focus-visible { outline: 2px solid var(--scadsai-blue-2); outline-offset: 2px; }
+.scadsai-feature-label { margin-bottom: .1rem; font: 400 .9rem/1.3 var(--scadsai-head); color: var(--scadsai-blue-2); }
+.scadsai-feature-title { font: 700 1rem/1.25 var(--scadsai-title); color: var(--scadsai-blue); }
+.scadsai-feature-title .scadsai-emoji { font-size: 1em; }
+.scadsai-feature-text { font: 400 .8rem/1.4 var(--scadsai-serif); color: var(--scadsai-muted); }
+.scadsai-feature-arrow {
+  position: absolute; right: .9rem; top: 50%; translate: 0 -50%;
+  font: 500 1.1rem/1 var(--scadsai-head); color: var(--scadsai-blue); transition: transform .15s ease;
+}
+.scadsai-feature:hover .scadsai-feature-arrow { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .scadsai-feature { animation: none; } .scadsai-feature-arrow { transition: none; } }

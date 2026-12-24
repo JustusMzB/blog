@@ -3,13 +3,13 @@
 <html lang="{{ site.Language.Lang }}" data-theme="light">
 <head>
   {{- partial "head.html" . }}
-  {{- with resources.Get "css/nips.css" | minify | fingerprint }}
+  {{- with resources.Get "css/scadsai.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{- end }}
   {{- /* Always the bright poster look: override PaperMod's auto dark mode (OS setting or saved site toggle) */}}
   <script>document.documentElement.dataset.theme = "light";</script>
 </head>
-<body id="top" class="nips-body">
+<body id="top" class="scadsai-body">
   {{- block "main" . }}{{ end }}
 </body>
 </html>

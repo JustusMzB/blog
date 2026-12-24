@@ -1,6 +1,6 @@
 /* Site colours: one neutral background per mode, pure greys without tint.
    Overrides PaperMod's variables (themes/paper-mod/assets/css/core/theme-vars.css).
-   The NeurIPS pages use their own --n-* variables and are unaffected. */
+   The NeurIPS pages use their own --scadsai-* variables and are unaffected. */
 
 :root {
   --theme: #ffffff;
