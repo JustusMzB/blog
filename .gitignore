@@ -1,0 +1,18 @@
+# Unscreened local material (photo originals with GPS data, backups, drafts)
+_private/
+
+# Hugo output and caches (deploys build into a fresh directory, see readme.md)
+/public/
+/resources/
+.hugo_build.lock
+hugo_stats.json
+assets/jsconfig.json
+
+# Tooling and OS files
+node_modules/
+__pycache__/
+.DS_Store
+
+# Local exports and generated drafts
+/Claude outputs/
+*.zip
