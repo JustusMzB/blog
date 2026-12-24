@@ -10,7 +10,7 @@ keywords: [Justus Meyer zu Bexten, year in review, personal, PhD, work-life bala
 
 {{< reel >}}
 
-I had a very full year, and one that bore a lot of fruit, especially at work. Things went well in my private life too, but starting my career has pushed me to my limits in many ways, above all in terms of time. I managed to hold on to most of what matters to me, and experienced many beautiful things. It was hard, and I am proud of it. Still, the extent of the strain came as a surprise to me. That may sound bleak, but overall, the good sides of my new life have outweighed the rest.
+I had a very full year, and one that bore a lot of fruit, especially at work. Things went well in my private life too, but starting my career pushed me to my limits, above all in terms of time. Just how much came as a surprise. Still, I managed to hold on to most of what matters to me, and experienced many beautiful things. It wasn't easy, and I am proud of it. Overall, the good sides of my new life have clearly outweighed the rest.
 
 ## But why?
 I have spent the last few weeks thinking about the past year, and have already written [a look back on my professional 2026]({{< relref "phd_year_one" >}})... Naturally, a lot of that thinking was about my private life as well. The motivation for a public career review is obvious, for a private one it is less clear. In the end, I am publishing this as a writing exercise, and to complete the professional side that I have presented here. And as a nicely worded reply to everyone who would like a long answer to the question of how this year has treated me.

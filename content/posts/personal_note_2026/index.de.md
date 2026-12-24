@@ -10,7 +10,7 @@ keywords: [Justus Meyer zu Bexten, Jahresrückblick, Persönliches, Promotion, W
 
 {{< reel >}}
 
-Ich hatte ein sehr volles Jahr, das insbesondere beruflich viele Früchte getragen hat. Auch privat lief es gut, doch der Berufseinstieg hat mich in vielerlei Hinsicht, aber vor allem zeitlich, an meine Grenzen gebracht. Ich konnte das meiste dessen, was mir wichtig ist, erhalten, und habe viel Schönes erlebt. Das war schwer, und ich bin stolz darauf. Das Ausmaß dieser Belastung kam für mich doch überraschend. Das mag trist klingen, aber insgesamt haben die schönen Seiten meines neuen Lebens überwogen.
+Ich hatte ein sehr volles Jahr, das vor allem beruflich viele Früchte getragen hat. Auch privat lief es gut, aber der Berufseinstieg hat mich an meine Grenzen gebracht, besonders zeitlich. Wie sehr, hat mich dann doch überrascht. Trotzdem konnte ich das meiste erhalten, was mir wichtig ist, und habe viel Schönes erlebt. Das war nicht leicht, und ich bin stolz darauf. Insgesamt haben die schönen Seiten meines neuen Lebens klar überwogen.
 
 ## Aber warum?
 Ich habe in den letzten Wochen über das letzte Jahr nachgedacht, und ja bereits [einen Rückblick auf mein berufliches 2026]({{< relref "phd_year_one" >}}) geschrieben... Dabei ging es selbstverständlich auch viel um mein Privatleben. Die Motivation für einen öffentlichen Karriere-Rückblick ist offensichtlich, bei einem privaten ist das nicht so klar. Letztendlich veröffentliche ich das hier als Schreib-Übung und Vervollständigung der beruflichen Seite, die ich hier präsentiert habe. Und als schön formulierte Auskunft an alle, die gerne eine lange Antwort auf die Frage hätten, wie es mir dieses Jahr ergangen ist.
