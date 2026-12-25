@@ -10,10 +10,10 @@ keywords: [Justus Meyer zu Bexten, year in review, personal, PhD, work-life bala
 
 {{< reel >}}
 
-I had a very full year, and one that bore a lot of fruit, especially at work. Things went well in my private life too, but starting my career pushed me to my limits, above all in terms of time. Just how much came as a surprise. Still, I managed to hold on to most of what matters to me, and experienced many beautiful things. It wasn't easy, and I am proud of it. Overall, the good sides of my new life have clearly outweighed the rest.
+2026 was a very full year, and a good one. I started my PhD, moved into a place of my own, and saw a lot of the people who matter to me. Time was much tighter than I had expected, but I held on to most of what is important to me, and I am proud of that.
 
 ## But why?
-I have spent the last few weeks thinking about the past year, and have already written [a look back on my professional 2026]({{< relref "phd_year_one" >}})... Naturally, a lot of that thinking was about my private life as well. The motivation for a public career review is obvious, for a private one it is less clear. In the end, I am publishing this as a writing exercise, and to complete the professional side that I have presented here. And as a nicely worded reply to everyone who would like a long answer to the question of how this year has treated me.
+I have spent the last few weeks thinking about the past year, and have already written [a look back on my professional 2026]({{< relref "phd_year_one" >}}). Naturally, a lot of that thinking was about my private life as well. So here is a nicely worded reply to everyone who would like a long answer to the question of how this year has treated me.
 
 ## The look back
 I found an entry in my diary, from March 2025:
@@ -21,9 +21,9 @@ I found an entry in my diary, from March 2025:
 
 I ticked off the "swim in it" part in Southeast Asia, after finishing my Master's in 2025. The rest very much took place this year.
 
-In January, after my trip, I could still enjoy a bit of quiet and support the people around me, while preparing for the start of my PhD in February. At the same time, I decided that it was time to leave my shared flat and start looking for a place of my own. And then work was already kicking off. In the first months especially, I got almost nothing done on the side except for the flat hunt. The cut was drastic.
+In January, after my trip, I could still enjoy a bit of quiet and support the people around me, while preparing for the start of my PhD in February. At the same time, I decided that it was time to leave my shared flat and start looking for a place of my own. And then work was already kicking off. In the first months, work and the flat hunt took up nearly all of my time.
 
-In April, after a number of viewings, I got my new flat in the southern city centre. However, I had to wallpaper it within two weeks... Those turned into the most exhausting two weeks I have had so far, with literally every waking minute spent on either the flat or work. But it was also incredibly uplifting: many friends were there and helped me, by lending me things or giving me their time. It would never have worked out otherwise. I am still surprised, and proud, that we got the flat ready to move into in two weeks. The final furnishing and decorating, though, kept me on my toes until July or so.
+In April, after a number of viewings, I got my new flat in the southern city centre. It still had to be wallpapered, though, and I had two weeks for that next to work. It was exhausting, but also incredibly uplifting: many friends were there and helped me, by lending me things or giving me their time. It would never have worked out otherwise. I am still surprised, and proud, that we got the flat ready to move into in time. The final furnishing and decorating then took until July or so.
 
 {{< gallery >}}
 {{< photo src="images/flat-renovation.jpg" alt="Justus sitting on the floor of an empty room with bare concrete walls, working on a laptop" caption="Working in the unrenovated flat, April 2026." >}}
@@ -34,7 +34,7 @@ In April, after a number of viewings, I got my new flat in the southern city cen
 
 After that, much of life was simply everyday life. Next to work, I often played [Doppelkopf](https://en.wikipedia.org/wiki/Doppelkopf) with friends, and I kept making it to small live gigs or parties. I also managed to visit my sisters, and my family in Swabia, quite often this year.
 
-Almost none of this happened by itself. I constantly had to fight my own exhaustion, keep optimising my time management, reshuffle priorities... After every work trip, I also had to rebuild many routines from scratch. In all of this, I feel that sport in particular is falling short. I manage just enough to prevent deterioration. The sports I do purely for fun, I hardly get to at all anymore.
+Fitting all of this in next to work took more planning than I was used to, and after every work trip I had to find my routines again. Not everything fit: sport, especially the kind I do purely for fun, got less room than I would like.
 
 {{< gallery >}}
 {{< photo src="images/sunrise-run.jpg" alt="Two runners on a meadow at sunrise" caption="Morning run, September 2026." >}}
@@ -42,7 +42,7 @@ Almost none of this happened by itself. I constantly had to fight my own exhaust
 {{< photo src="images/lake-sunrise.jpg" alt="Pink and orange sky above a meadow and the lake shore" caption="Morning at Lake Cospuden, October 2026." >}}
 {{< /gallery >}}
 
-There are no more semester breaks, so I have no long journeys to report either. But I treasure my highlights all the more! Many visits to friends, and many visitors who stayed with me, e.g. in/from Berlin, Hamburg, Ulm, Jena... My girlfriend and I also took the train to Portugal, via Avignon and Madrid, and spent time in the Black Forest with my family in autumn. I went to Fusion with her and friends, even if the weather made it a bit harder to enjoy this year... And most recently, I also got to meet my girlfriend's grandmas. At the end of the year, there was even room for a few days of surfing in Sydney.
+Semester breaks are over, so the trips got shorter, and I treasure them all the more. Many visits to friends, and many visitors who stayed with me, e.g. in/from Berlin, Hamburg, Ulm, Jena... My girlfriend and I also took the train to Portugal, via Avignon and Madrid, and spent time in the Black Forest with my family in autumn. I went to Fusion with her and friends. And most recently, I also got to meet my girlfriend's grandmas. At the end of the year, there was even room for a few days of surfing in Sydney.
 
 {{< gallery >}}
 {{< photo src="images/suit-walk.jpg" alt="Justus in a suit on a footpath, holding up a small bottle" caption="In a suit, May 2026." anchor="Top" >}}
@@ -54,20 +54,19 @@ There are no more semester breaks, so I have no long journeys to report either. 
 {{< photo src="images/sydney-surf.jpg" alt="Justus sitting on a wooden fence next to a surfboard" caption="Surfing in Sydney, December 2026." >}}
 {{< /gallery >}}
 
-I am super happy with this year, and especially with the fact that I still feel connected to my friends, despite the workload. There is plenty more that I like to look back on. But it is also clear to me that, in the long run, I would pay for a workload like this with my health.
-Next year, I want to find ways to make room for movement in my life. I could, for example, work for a while from a place that lets me surf every day, even if it costs me money.
+I am super happy with this year, and especially with how connected I still feel to my friends. There is plenty more that I like to look back on. I don't want to keep up this pace forever, though, so next year I will make more room for movement. I could, for example, work for a while from a place that lets me surf every day.
 
-So there it is, the long answer. Life remains exciting, but that was to be expected. Apologies if I stayed very vague in some places, but in the end, all of this is rather private after all. I think everyone involved knows which part is meant for them :)
+So there it is, the long answer. Life remains exciting, but that was to be expected. Some of this I have kept vague on purpose, because it is private. I think everyone involved knows which part is meant for them :)
 
 {{< photo src="images/lake-panorama.jpg" alt="Panorama of a lake at sunrise with a jetty in the foreground" caption="Sunrise at Lake Cospuden, October 2026." >}}
 
 ## Thank you
-Now it's going to get a little cheesy, but I am very grateful to many people.
+I am very grateful to many people.
+
+Many old friends were very present to me this year, on visits or in everyday life. With every year, I notice my trust in you growing. It is beautiful to see that friendships like these last over a long time, and also reawaken when the opportunity arises.
 
 Some of my friends were away a lot this year, and some of them will stay away for the long run. I really felt how lucky I was to have you around when you were here. I was very happy whenever I got to see you. And I look forward to the time when we can take up a closer place in each other's lives again.
 
-Many old friends were also very present to me, on visits or in everyday life. With every year, I notice my trust in you growing. It is beautiful to see that friendships like these last over a long time, and also reawaken when the opportunity arises.
-
 My sisters, my nephew and my whole family have also been a great joy to me this year, even if the occasions for seeing each other were not always happy ones. I am very glad to have you.
 
-And time and again, I was amazed by how much joy and support my girlfriend and I could give each other in this demanding year.
+And time and again, I was amazed by how much joy and support my girlfriend and I could give each other in this full year.
